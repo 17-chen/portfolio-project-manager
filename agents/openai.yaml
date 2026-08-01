@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Project Manager"
+  short_description: "Maintain durable project context and delivery records"
+  default_prompt: "Use $portfolio-project-manager to inspect this repository, restore its project context, and recommend the next safe development step."
